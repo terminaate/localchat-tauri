@@ -1,0 +1,34 @@
+.screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.stageText {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.subText {
+  margin: 0;
+  font-size: 0.875rem;
+  opacity: 0.75;
+}
+
+.errorBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 420px;
+}
+
+.errorMessage {
+  margin: 0;
+  font-size: 0.95rem;
+}
