@@ -1,6 +1,6 @@
 import { Button, LoadingIndicator } from "material/react";
 import styles from "./loading.module.css";
-import { StartPeerProgress } from "../../bindings";
+import type { StartPeerProgress } from "../../bindings";
 
 export type PeerStage = StartPeerProgress["event"] | "initializing";
 

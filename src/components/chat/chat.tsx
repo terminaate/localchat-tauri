@@ -49,7 +49,13 @@ export const MessageInput = () => {
       return;
     }
 
-    commands.sendMessage(trimmed);
+    if (trimmed.startsWith("/direct")) {
+      const [, peerId, message] = trimmed.split(" ");
+
+      commands.sendDirectMessage(peerId, message);
+    } else {
+      commands.sendMessage(trimmed);
+    }
 
     setDraft("");
   };
